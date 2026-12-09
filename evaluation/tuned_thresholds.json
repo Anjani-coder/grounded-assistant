@@ -1,0 +1,11 @@
+{
+  "min_similarity": 0.325,
+  "off_topic_similarity": 0.225,
+  "off_topic_overlap": 0.5,
+  "dev_score": 27.0,
+  "dev_total": 29,
+  "equally_good_combinations": 136,
+  "tuned_on": "dev split only",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "timestamp_utc": "2026-12-09T14:08:09+00:00"
+}

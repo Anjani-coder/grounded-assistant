@@ -1,0 +1,27 @@
+# Secrets - NEVER commit
+.env
+
+# Local vector database (generated)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files uploaded through the Streamlit app
+uploads/
+
+# Output of scripts/verify_all.ps1 (send it for review if asked; do not commit)
+verification_output/
+verification_bundle.zip

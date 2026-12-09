@@ -1,0 +1,28 @@
+Nimbus Cloud Labs - IT Security Policy (Evaluation Corpus)
+
+Purpose
+This policy explains how Nimbus Cloud Labs protects company and customer data. It applies to all employees, interns, and contractors.
+
+Passwords and authentication
+Passwords must be at least 14 characters long. Passwords are changed only when a compromise is suspected, not on a fixed schedule. Multi-factor authentication is mandatory for email, the code repository, and the cloud console. Administrators must use a hardware security key instead of an authenticator app.
+
+Devices
+Every company laptop has full-disk encryption turned on by the IT team before it is handed over. Employees must lock their screen when they leave their desk. Lost or stolen devices must be reported to the IT helpdesk within 2 hours.
+
+Networks and remote access
+When working from a public Wi-Fi network, employees must connect through the company VPN called NimbusGate. Personal routers are not allowed in the Harbor Building.
+
+Removable media and software
+USB storage devices are blocked by default. An exception requires a ticket approved by the security lead. Software may only be installed from the approved catalog named NimbusStore.
+
+Incident reporting
+Any suspected security incident must be reported to security@nimbuscloudlabs.example within 1 hour. The Sentinel team, which is the security response team, acknowledges every report within 4 hours.
+
+Access management
+Access rights are reviewed every 90 days. When an employee leaves, all access is removed by 18:00 on their last working day.
+
+Backups
+Customer data is backed up every night. Backups are kept for 35 days.
+
+Visitors
+Visitors must sign in at reception, wear a visitor badge, and be escorted by an employee at all times.

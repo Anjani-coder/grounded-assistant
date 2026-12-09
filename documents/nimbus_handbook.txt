@@ -1,0 +1,28 @@
+Nimbus Cloud Labs - Employee Handbook (Sample Document)
+
+About the company
+Nimbus Cloud Labs is a fictional software company founded in 2019 in Pune, India. It builds monitoring tools for small online shops. The company has about 120 employees and one office, called the Harbor Building.
+
+Working hours
+The standard working week is Monday to Friday. Core hours are 10:00 to 16:00, and during these hours every employee must be available. Outside core hours, employees may start and finish work at flexible times as long as they complete 8 working hours each day.
+
+Annual leave
+Every full-time employee receives 24 days of paid annual leave per calendar year. Up to 5 unused leave days can be carried over to the next year. Leave requests must be submitted at least 2 weeks in advance through the PeopleDesk portal and are approved by the employee's team lead.
+
+Sick leave
+Employees receive 10 days of paid sick leave per year. A doctor's note is required when sick leave lasts more than 3 consecutive days.
+
+Remote work policy
+Employees may work from home up to 3 days per week. Tuesday and Thursday are mandatory office days for everyone, so that teams can meet in person. Remote work from another city or country requires written approval from the team lead.
+
+Equipment and home office
+Every employee receives a company laptop, which is replaced every 3 years. New employees also receive a one-time home-office allowance of 300 USD for a desk, chair, or monitor. Receipts must be uploaded to PeopleDesk within 30 days.
+
+Information security
+All employees must use the company password manager and enable multi-factor authentication on every work account. Suspected phishing emails must be reported to security@nimbuscloudlabs.example within 1 hour. Company data must never be copied to personal cloud storage.
+
+Expense claims
+Business travel and client-meeting expenses are reimbursed when claimed within 30 days of the expense. Claims are submitted in PeopleDesk and are paid together with the monthly payroll.
+
+Interns
+Interns work a maximum of 30 hours per week. Each intern is assigned a mentor for the full internship. The intern stipend is paid on the 5th day of every month. Interns receive 1 day of paid leave per month of internship.
